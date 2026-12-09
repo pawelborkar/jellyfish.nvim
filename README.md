@@ -200,7 +200,7 @@ vim.cmd("colorscheme jellyfish")
 | `yellow` | `#ffd900` | Strings and alerts |
 | `orange` | `#ff7e34` | Numbers and warning diagnostics |
 | `green` | `#00ff55` | Git additions |
-| `red` | `#ff0000` | Git deletions / critical highlights |
+| `red` | `#E63956` | Git deletions / critical highlights |
 | `purple` | `#C792EA` | Types and structural elements |
 | `comment` | `#838383` | Comments |
 
@@ -233,6 +233,27 @@ vim.api.nvim_create_autocmd("ColorScheme", {
 
 vim.cmd("colorscheme jellyfish")
 ```
+
+---
+
+## 🐱 Kitty Terminal Theme
+
+A matching [Kitty](https://sw.kovidgoyal.net/kitty/) theme using the JellyFish palette is available at [`extras/kitty/jellyfish.conf`](./extras/kitty/jellyfish.conf).
+
+1. Copy or symlink it into your Kitty configuration directory:
+
+```sh
+mkdir -p ~/.config/kitty/themes
+ln -s "$(pwd)/extras/kitty/jellyfish.conf" ~/.config/kitty/themes/jellyfish.conf
+```
+
+2. Include it in `~/.config/kitty/kitty.conf`:
+
+```conf
+include themes/jellyfish.conf
+```
+
+3. Reload Kitty config (`Ctrl+Shift+F5` on Linux or `Cmd+Ctrl+,` on macOS).
 
 ---
 
